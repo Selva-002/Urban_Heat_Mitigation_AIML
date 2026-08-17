@@ -1,0 +1,38 @@
+# Large AI Models and Datasets
+*.pkl
+*.h5
+*.pt
+*.pth
+*.onnx
+*.csv
+*.parquet
+*.feather
+
+# Data and Model Folders
+models/
+data/
+outputs/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+venv/
+env/
+.env
+
+# Frontend Dependencies and Builds
+node_modules/
+cool-city-lab/node_modules/
+.output/
+cool-city-lab/.output/
+.wrangler/
+cool-city-lab/.wrangler/
+dist/
+build/
+.cache/
+
+# OS Generated
+.DS_Store
+Thumbs.db
