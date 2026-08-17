@@ -1,19 +1,13 @@
-# Large AI Models and Datasets
-*.pkl
+# Ignore oversized uncompressed raw files (>100MB)
+data/Chennai_AI_Recommendations.csv
+
+# Ignore large raw model checkpoints if oversized
 *.h5
 *.pt
 *.pth
 *.onnx
-*.csv
-*.parquet
-*.feather
 
-# Data and Model Folders
-models/
-data/
-outputs/
-
-# Python Cache
+# Python Cache & Virtual Environments
 __pycache__/
 *.py[cod]
 *$py.class
