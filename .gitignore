@@ -1,7 +1,4 @@
-# Ignore oversized uncompressed raw files (>100MB)
-data/Chennai_AI_Recommendations.csv
-
-# Ignore large raw model checkpoints if oversized
+# Large raw model checkpoints if oversized
 *.h5
 *.pt
 *.pth
@@ -16,7 +13,7 @@ venv/
 env/
 .env
 
-# Frontend Dependencies and Builds
+# Frontend Dependencies and Builds (standard gitignore for React/Node projects)
 node_modules/
 cool-city-lab/node_modules/
 .output/
